@@ -3,5 +3,5 @@
 
 **Welcome to Cebu Taxi Driver wiki!**
 
-## About Us
+## [https://github.com/cebufooddroid/TaxiDriver/wiki/About-Us](About US)
 
